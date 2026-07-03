@@ -8,7 +8,7 @@ import LoginPage from './pages/Auth/LoginPage'
 import RegisterPage from './pages/Auth/RegisterPage'
 import NotFoundPage from './pages/NotFoundPage'
 import DashboardPage from './pages/Dashboard/DashboardPage'
-import ProtectedRoute from './Components/auth/ProtectedRoute'
+import ProtectedRoute from './components/auth/ProtectedRoute'
 import DocumentListPage from './pages/Documents/DocumentListPage'
 import DocumentDetailPage from './pages/Documents/DocumentDetailPage'
 import FlashcardListPage from "./pages/Flashcards/FlashcardListPage"
